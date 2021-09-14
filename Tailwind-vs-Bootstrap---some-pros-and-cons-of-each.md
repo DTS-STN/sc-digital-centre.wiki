@@ -2,19 +2,12 @@
 ## Pros 
 
 *     Bootstrap is an open source front end framework used for Web application dev.  
-
 *     Predefined classes that are used to construct the ui. 
-
 *     Responsive classes use a 12 grid system for layout – adjusts the layout based on the screensize. 
-
 *     Supports javascript components like tooltips, modal windows, alerts etc. Although requires popperjs to also be installed 
-
 *     Fairly customizable 
-
 *     Cross browser compatible. 
-
 *     Good Documentation 
-
 *     Mobile first styling 
 
 ## Cons 
