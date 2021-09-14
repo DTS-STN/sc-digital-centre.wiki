@@ -30,6 +30,7 @@
 *     Some components include embedded SVG's and can cause issues with some content security policies. Items included here are – accordion, close button, checkbox and radio, switches, navbar toggle buttons and more.  
 
 In a takeaway, bootstrap is great for getting a website up and going with premade classes and styles but requires more work to configure if customization is what you are looking for. It would be difficult to extract away from bootstrap because of the encompassing nature of the tag structure. 
+There may be room for the two to work together so adding tailwind after the fact may work (although untested to date). 
 
 # Tailwind. 
 
