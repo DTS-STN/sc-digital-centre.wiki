@@ -58,5 +58,7 @@ Tailwind is a CSS utility framework. It is unlike other frameworks like bootstra
 
 *     There aren't components provided but there is a plug in that can be added called headless UI. 
 
+*     Can lack consistency in similarly styled elements because of the high customizability 
+
 
 Tailwind is very easy and quick to learn and an produce excellent results in little time. Because of its flexibility and versatility it would be recommended. Many react components have already been created using tailwind and can easily be adopted and molded to other projects.  
