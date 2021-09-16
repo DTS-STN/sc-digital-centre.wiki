@@ -9,6 +9,7 @@
 *     Cross browser compatible. 
 *     Good Documentation 
 *     Mobile first styling 
+*     Highly supported with many extensions 
 
 ## Cons 
 
