@@ -17,7 +17,7 @@
 
 *     Requires special classes that create the look so will require some learning 
 
-*     The look is all the same unless customized 
+*     The look is all the same unless customized (which could be a pro depending on how it's used)
 
 *     Somewhat complicated customization - Non customized look can take some work. 
 
