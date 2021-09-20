@@ -50,6 +50,8 @@ Tailwind is a CSS utility framework. It is unlike other frameworks like bootstra
 
 *     Can also create components in separate style sheets if wanted. 
 
+*     Implemented throughout DTS
+
 ## Cons 
 
 *     Requires a bit of a learning curve to get used to how it works 
