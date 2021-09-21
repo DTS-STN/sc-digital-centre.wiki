@@ -1,13 +1,17 @@
 # WET
+
 ## Pros
-- already used by many departments
-- similar look and feel to all other sites
-- Full implementation of bootstrap within the government
+
+- The standard amongst many departments
+- Similar look and feel to all other sites
+- Provides a full implementation of bootstrap within the government
+
 ## Cons
-- doesn't work well with React
-- not easily customizable
-- uses older technology and not always updated - for eg. bootstrap 3
-- react jsx doesn't support class as it is a key word in js. It opts for className instead.
+- Integrates poorly with React. An excellent example can be seen with the library react-bootstrap designed to solve this problem.
+- Customisation is difficult and would silo to specific projects
+- Uses older technology and not always updated - for eg. bootstrap 3
+- React is a SPA (Single Page Application) causing issues with default WET controls for routing.
+- React jsx (JavaScript XML) doesn't support class as it is a key word in js. It opts for className instead leading to issues copying large code snippets and templates.
 
 # Bootstrap. 
 ## Pros 
