@@ -25,7 +25,7 @@
 -  Good Documentation 
 -  Mobile first styling 
 -  Highly supported with many extensions 
-- React-bootstrap is a popular fully supported framework that easily integrates with latest released version of bootstrap in beta
+- [React-bootstrap](https://react-bootstrap.github.io/) is a popular fully supported framework that easily integrates with latest released version of bootstrap in beta
 - WET is an implementation of bootstrap. However, it is also the standard over vanilla bootstrap
 
 ## Notes from Sidra
