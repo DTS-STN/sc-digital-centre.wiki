@@ -14,6 +14,15 @@
 *     Good Documentation 
 *     Mobile first styling 
 *     Highly supported with many extensions 
+## Notes from Sidra
+> So we have a design system! Bootstrap could be more reliable because of its pre-existing components mapping to the design elements we’re like going to be using (accordions, tabs, tables), not forcing us to make nth hour decisions about “vertical padding” and which class to tack on... Endless CSS classes in Tailwind create more issues with visual consistency. Adding utility classes can sometimes feel arbitrary; designers have clearer guidelines when we have existing UI components, not just utility classes.
+> Designing form fields and fieldsets for Bootstrap is actually heavenly compared to doing it from scratch... and those table classes are top notch!
+> This isn’t a good reason but Bootstrap is more accessible to designer-devs like me who don’t have bandwidth to write JS
+> We designer-devs like the crispy clear output! Vanilla HTML is niiiice, and it’s good for front end and WCAG folks assessing code etc, or for external reviews. Compiled and minified is hard to assess - and I don’t wanna have to compile stuff anytime I wanna make a CSS change.
+> WET WET WET! Also that Bootstrap documentation is a blessing.
+> Classic 12 columns is easier to design for than flexbox (that being said, we CAN use flexbox within Bootstrap too). Our design system isn't too wild and fits so very neatly within these constraints!
+> I prefer Bootstrap's simple breakpoints
+> I am not entirely sure if we can use SCSS/SASS with Tailwind but it's a reallllly nice thing for Bootstrap!
 
 ## Cons 
 
