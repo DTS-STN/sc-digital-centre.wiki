@@ -21,6 +21,9 @@
 -  Good Documentation 
 -  Mobile first styling 
 -  Highly supported with many extensions 
+- React-bootstrap is a popular fully supported framework that easily integrates with latest released version of bootstrap in beta
+- WET is an implementation of bootstrap. However, it is also the standard over vanilla bootstrap
+
 ## Notes from Sidra
 > So we have a design system! Bootstrap could be more reliable because of its pre-existing components mapping to the design elements we’re like going to be using (accordions, tabs, tables), not forcing us to make nth hour decisions about “vertical padding” and which class to tack on... Endless CSS classes in Tailwind create more issues with visual consistency. Adding utility classes can sometimes feel arbitrary; designers have clearer guidelines when we have existing UI components, not just utility classes.
 > Designing form fields and fieldsets for Bootstrap is actually heavenly compared to doing it from scratch... and those table classes are top notch!
@@ -30,8 +33,6 @@
 > Classic 12 columns is easier to design for than flexbox (that being said, we CAN use flexbox within Bootstrap too). Our design system isn't too wild and fits so very neatly within these constraints!
 > I prefer Bootstrap's simple breakpoints
 > I am not entirely sure if we can use SCSS/SASS with Tailwind but it's a reallllly nice thing for Bootstrap!
-- react-bootstrap is a popular fully supported framework that easily integrates with latest released version of bootstrap in beta
-- WET is an implementation of bootstrap. However, it is also the standard over vanilla bootstrap
 
 ## Cons 
 
@@ -44,10 +45,10 @@
 - Somewhat complicated customization - Non customized look can take some work. 
 
 - Some components include embedded SVG's and can cause issues with some content security policies. Items included here are – accordion, close button, checkbox and radio, switches, navbar toggle buttons and more.  
+- Implementing vanilla Bootstrap as a design system is the same concept as WET and would lead to the same result as what WET5 is achieving
 
 In a takeaway, bootstrap is great for getting a website up and going with premade classes and styles but requires more work to configure if customization is what you are looking for. It would be difficult to extract away from bootstrap because of the encompassing nature of the tag structure. 
 There may be room for the two to work together so adding tailwind after the fact may work (although untested to date). 
-- Implementing vanilla Bootstrap as a design system is the same concept as WET and would lead to the same result as what WET5 is achieving
 
 # Tailwind. 
 
