@@ -11,15 +11,15 @@
 # Bootstrap. 
 ## Pros 
 
--     Bootstrap is an open source front end framework used for Web application dev.  
--     Predefined classes that are used to construct the ui. 
--     Responsive classes use a 12 grid system for layout – adjusts the layout based on the screensize. 
--     Supports javascript components like tooltips, modal windows, alerts etc. Although requires popperjs to also be installed 
--     Fairly customizable 
--     Cross browser compatible. 
--     Good Documentation 
--     Mobile first styling 
--     Highly supported with many extensions 
+-  Bootstrap is an open source front end framework used for Web application dev.  
+-  Predefined classes that are used to construct the ui. 
+-  Responsive classes use a 12 grid system for layout – adjusts the layout based on the screensize. 
+-  Supports javascript components like tooltips, modal windows, alerts etc. Although requires popperjs to also be installed 
+-  Fairly customizable 
+-  Cross browser compatible. 
+-  Good Documentation 
+-  Mobile first styling 
+-  Highly supported with many extensions 
 ## Notes from Sidra
 > So we have a design system! Bootstrap could be more reliable because of its pre-existing components mapping to the design elements we’re like going to be using (accordions, tabs, tables), not forcing us to make nth hour decisions about “vertical padding” and which class to tack on... Endless CSS classes in Tailwind create more issues with visual consistency. Adding utility classes can sometimes feel arbitrary; designers have clearer guidelines when we have existing UI components, not just utility classes.
 > Designing form fields and fieldsets for Bootstrap is actually heavenly compared to doing it from scratch... and those table classes are top notch!
