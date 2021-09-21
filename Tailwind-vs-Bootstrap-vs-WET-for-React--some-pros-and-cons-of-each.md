@@ -1,7 +1,8 @@
 # WET
 ## Pros
- - already used by many departments
+- already used by many departments
 - similar look and feel to all other sites
+- Full implementation of bootstrap within the government
 ## Cons
 - doesn't work well with React
 - not easily customizable
@@ -30,6 +31,7 @@
 > I prefer Bootstrap's simple breakpoints
 > I am not entirely sure if we can use SCSS/SASS with Tailwind but it's a reallllly nice thing for Bootstrap!
 - react-bootstrap is a popular fully supported framework that easily integrates with latest released version of bootstrap in beta
+- WET is an implementation of bootstrap. However, it is also the standard over vanilla bootstrap
 
 ## Cons 
 
@@ -45,6 +47,7 @@
 
 In a takeaway, bootstrap is great for getting a website up and going with premade classes and styles but requires more work to configure if customization is what you are looking for. It would be difficult to extract away from bootstrap because of the encompassing nature of the tag structure. 
 There may be room for the two to work together so adding tailwind after the fact may work (although untested to date). 
+- Implementing vanilla Bootstrap as a design system is the same concept as WET and would lead to the same result as what WET5 is achieving
 
 # Tailwind. 
 
