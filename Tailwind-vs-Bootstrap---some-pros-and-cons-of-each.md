@@ -11,15 +11,15 @@
 # Bootstrap. 
 ## Pros 
 
-*     Bootstrap is an open source front end framework used for Web application dev.  
-*     Predefined classes that are used to construct the ui. 
-*     Responsive classes use a 12 grid system for layout – adjusts the layout based on the screensize. 
-*     Supports javascript components like tooltips, modal windows, alerts etc. Although requires popperjs to also be installed 
-*     Fairly customizable 
-*     Cross browser compatible. 
-*     Good Documentation 
-*     Mobile first styling 
-*     Highly supported with many extensions 
+-     Bootstrap is an open source front end framework used for Web application dev.  
+-     Predefined classes that are used to construct the ui. 
+-     Responsive classes use a 12 grid system for layout – adjusts the layout based on the screensize. 
+-     Supports javascript components like tooltips, modal windows, alerts etc. Although requires popperjs to also be installed 
+-     Fairly customizable 
+-     Cross browser compatible. 
+-     Good Documentation 
+-     Mobile first styling 
+-     Highly supported with many extensions 
 ## Notes from Sidra
 > So we have a design system! Bootstrap could be more reliable because of its pre-existing components mapping to the design elements we’re like going to be using (accordions, tabs, tables), not forcing us to make nth hour decisions about “vertical padding” and which class to tack on... Endless CSS classes in Tailwind create more issues with visual consistency. Adding utility classes can sometimes feel arbitrary; designers have clearer guidelines when we have existing UI components, not just utility classes.
 > Designing form fields and fieldsets for Bootstrap is actually heavenly compared to doing it from scratch... and those table classes are top notch!
@@ -32,15 +32,15 @@
 
 ## Cons 
 
-*       Can require lots of style overrides and might require you to compile your own version to eliminate bloat and this can create slower loading times for users. - no purge CSS 
+-       Can require lots of style overrides and might require you to compile your own version to eliminate bloat and this can create slower loading times for users. - no purge CSS 
 
-*     Requires special classes that create the look so will require some learning 
+-     Requires special classes that create the look so will require some learning 
 
-*     The look is all the same unless customized (which could be a pro depending on how it's used)
+-     The look is all the same unless customized (which could be a pro depending on how it's used)
 
-*     Somewhat complicated customization - Non customized look can take some work. 
+-     Somewhat complicated customization - Non customized look can take some work. 
 
-*     Some components include embedded SVG's and can cause issues with some content security policies. Items included here are – accordion, close button, checkbox and radio, switches, navbar toggle buttons and more.  
+-     Some components include embedded SVG's and can cause issues with some content security policies. Items included here are – accordion, close button, checkbox and radio, switches, navbar toggle buttons and more.  
 
 In a takeaway, bootstrap is great for getting a website up and going with premade classes and styles but requires more work to configure if customization is what you are looking for. It would be difficult to extract away from bootstrap because of the encompassing nature of the tag structure. 
 There may be room for the two to work together so adding tailwind after the fact may work (although untested to date). 
@@ -51,35 +51,35 @@ Tailwind is a CSS utility framework. It is unlike other frameworks like bootstra
 
 ## Pros 
 
-*     Use tailwind directly in your HTML. Style elements directly and quickly. No need to write the CSS yourself saving time. 
+-     Use tailwind directly in your HTML. Style elements directly and quickly. No need to write the CSS yourself saving time. 
 
-*     Predefined classes 
+-     Predefined classes 
 
-*     Very easily customized, All customization done in config file. 
+-     Very easily customized, All customization done in config file. 
 
-*     Good documentation 
+-     Good documentation 
 
-*     Responsive design 
+-     Responsive design 
 
-*     Unused styles are purged making the file smaller (purge css) 
+-     Unused styles are purged making the file smaller (purge css) 
 
-*     Headless UI plug in for adding components like bootstrap for menu, listbox, switch, radio and more.  
+-     Headless UI plug in for adding components like bootstrap for menu, listbox, switch, radio and more.  
 
-*     Mobile first styling 
+-     Mobile first styling 
 
-*     Can also create components in separate style sheets if wanted. 
+-     Can also create components in separate style sheets if wanted. 
 
-*     Implemented throughout DTS
+-     Implemented throughout DTS
 
 ## Cons 
 
-*     Requires a bit of a learning curve to get used to how it works 
+-    Requires a bit of a learning curve to get used to how it works 
 
-*     The classes can end up being quite long. 
+-     The classes can end up being quite long. 
 
-*     There aren't components provided but there is a plug in that can be added called headless UI. 
+-     There aren't components provided but there is a plug in that can be added called headless UI. 
 
-*     Can lack consistency in similarly styled elements because of the high customizability 
+-     Can lack consistency in similarly styled elements because of the high customizability 
 
 
 Tailwind is very easy and quick to learn and an produce excellent results in little time. Because of its flexibility and versatility it would be recommended. Many react components have already been created using tailwind and can easily be adopted and molded to other projects.  
