@@ -6,7 +6,7 @@
 - doesn't work well with React
 - not easily customizable
 - uses older technology and not always updated - for eg. bootstrap 3
-
+- react jsx doesn't support class as it is a key word in js. It opts for className instead.
 
 # Bootstrap. 
 ## Pros 
@@ -29,6 +29,7 @@
 > Classic 12 columns is easier to design for than flexbox (that being said, we CAN use flexbox within Bootstrap too). Our design system isn't too wild and fits so very neatly within these constraints!
 > I prefer Bootstrap's simple breakpoints
 > I am not entirely sure if we can use SCSS/SASS with Tailwind but it's a reallllly nice thing for Bootstrap!
+- react-bootstrap is a popular fully supported framework that easily integrates with latest released version of bootstrap in beta
 
 ## Cons 
 
@@ -70,6 +71,8 @@ Tailwind is a CSS utility framework. It is unlike other frameworks like bootstra
 - Can also create components in separate style sheets if wanted. 
 
 - Implemented throughout DTS
+
+- Vanilla Tailwind is fully supported by React
 
 ## Cons 
 
