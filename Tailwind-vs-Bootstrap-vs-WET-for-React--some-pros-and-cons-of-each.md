@@ -11,7 +11,7 @@
 - Customisation is difficult and would silo to specific projects
 - Uses older technology and not always updated - for eg. bootstrap 3
 - React is a SPA (Single Page Application) causing issues with default WET controls for routing.
-- React jsx (JavaScript XML) doesn't support class as it is a key word in js. It opts for className instead leading to issues copying large code snippets and templates.
+- React jsx (JavaScript XML) doesn't support the following that I've found from implementing a single template. class, for, hreflang and maxlength. It opts for className, htmlFor, hrefLang and maxLenght instead leading to issues copying large code snippets and templates.
 
 # Bootstrap. 
 ## Pros 
