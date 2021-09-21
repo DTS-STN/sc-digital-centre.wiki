@@ -1,6 +1,12 @@
 # WET
 ## Pros
+ - already used by many departments
+- similar look and feel to all other sites
 ## Cons
+- doesn't work well with React
+- not easily customizable
+- uses older technology and not always updated - for eg. bootstrap 3
+
 
 # Bootstrap. 
 ## Pros 
