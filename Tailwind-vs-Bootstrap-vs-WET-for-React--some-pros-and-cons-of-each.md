@@ -1,23 +1,25 @@
-# Supporting Resources
+# WET vs Bootstrap vs Tailwind
+
+## Supporting Resources
 [CSS vs Bootstrap vs Tailwind article by Victoria](https://lo-victoria.com/vanilla-css-vs-bootstrap-vs-tailwind-an-analysis)
 
-# WET
+## WET
 
-## Pros
+### Pros
 
 - The standard amongst many departments
 - Similar look and feel to all other sites
 - Provides a full implementation of bootstrap within the government
 
-## Cons
+### Cons
 - Integrates poorly with React. An excellent example can be seen with the library react-bootstrap designed to solve this problem.
 - Customisation is difficult and would silo to specific projects
 - Uses older technology and not always updated - for eg. bootstrap 3
 - React is a SPA (Single Page Application) causing issues with default WET controls for routing.
 - React jsx (JavaScript XML) doesn't support the following that I've found from implementing a single template. class, for, hreflang and maxlength. It opts for className, htmlFor, hrefLang and maxLenght instead leading to issues copying large code snippets and templates.
 
-# Bootstrap. 
-## Pros 
+## Bootstrap. 
+### Pros 
 
 -  Bootstrap is an open source front end framework used for Web application dev.  
 -  Predefined classes that are used to construct the ui. 
@@ -31,7 +33,7 @@
 - [React-bootstrap](https://react-bootstrap.github.io/) is a popular fully supported framework that easily integrates. Currently on bootstrap version 4 with version 5 in beta.
 - WET is an implementation of bootstrap. However, it is also the standard over vanilla bootstrap
 
-## Notes from Sidra
+### Notes from Sidra
 > So we have a design system! Bootstrap could be more reliable because of its pre-existing components mapping to the design elements we’re like going to be using (accordions, tabs, tables), not forcing us to make nth hour decisions about “vertical padding” and which class to tack on... Endless CSS classes in Tailwind create more issues with visual consistency. Adding utility classes can sometimes feel arbitrary; designers have clearer guidelines when we have existing UI components, not just utility classes.
 > Designing form fields and fieldsets for Bootstrap is actually heavenly compared to doing it from scratch... and those table classes are top notch!
 > This isn’t a good reason but Bootstrap is more accessible to designer-devs like me who don’t have bandwidth to write JS
@@ -41,7 +43,7 @@
 > I prefer Bootstrap's simple breakpoints
 > I am not entirely sure if we can use SCSS/SASS with Tailwind but it's a reallllly nice thing for Bootstrap!
 
-## Cons 
+### Cons 
 
 - Can require lots of style overrides and might require you to compile your own version to eliminate bloat and this can create slower loading times for users. - no purge CSS 
 
@@ -57,11 +59,11 @@
 In a takeaway, bootstrap is great for getting a website up and going with premade classes and styles but requires more work to configure if customization is what you are looking for. It would be difficult to extract away from bootstrap because of the encompassing nature of the tag structure. 
 There may be room for the two to work together so adding tailwind after the fact may work (although untested to date). 
 
-# Tailwind. 
+## Tailwind. 
 
 Tailwind is a CSS utility framework. It is unlike other frameworks like bootstrap as tailwind doesn't provide any built in UI components. "Tailwind is written in PostCSS and configured in JavaScript, which means you have the full power of a real programming language at your fingertips." 
 
-## Pros 
+### Pros 
 
 - Use tailwind directly in your HTML. Style elements directly and quickly. No need to write the CSS yourself saving time. 
 
@@ -85,7 +87,7 @@ Tailwind is a CSS utility framework. It is unlike other frameworks like bootstra
 
 - Vanilla Tailwind is fully supported by React
 
-## Cons 
+### Cons 
 
 - Requires a bit of a learning curve to get used to how it works 
 
