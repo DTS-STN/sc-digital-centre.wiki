@@ -1,10 +1,10 @@
 # WET vs Bootstrap vs Tailwind
 
 ## Supporting Resources
-[CSS vs Bootstrap vs Tailwind article by Victoria](https://lo-victoria.com/vanilla-css-vs-bootstrap-vs-tailwind-an-analysis)
-[WET site](https://wet-boew.github.io/wet-boew/index.html)
-[Bootstrap site](https://getbootstrap.com/)
-[Tailwind site](https://tailwindcss.com/)
+* [CSS vs Bootstrap vs Tailwind article by Victoria](https://lo-victoria.com/vanilla-css-vs-bootstrap-vs-tailwind-an-analysis)
+* [WET site](https://wet-boew.github.io/wet-boew/index.html)
+* [Bootstrap site](https://getbootstrap.com/)
+* [Tailwind site](https://tailwindcss.com/)
 
 ## WET
 
