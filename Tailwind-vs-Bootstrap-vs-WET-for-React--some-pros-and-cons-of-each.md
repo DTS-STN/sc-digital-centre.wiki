@@ -1,3 +1,6 @@
+# Supporting Resources
+[CSS vs Bootstrap vs Tailwind article by Victoria](https://lo-victoria.com/vanilla-css-vs-bootstrap-vs-tailwind-an-analysis)
+
 # WET
 
 ## Pros
