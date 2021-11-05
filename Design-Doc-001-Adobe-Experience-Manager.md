@@ -23,4 +23,4 @@ Option 1 is the next best in the event option 2 becomes not viable. It is the st
 
 AEM Content Models are the templates that define content fragments. A single model approach is being taken to build one content model that is generic but flexible to fit the design and give content creators flexibility. A single model fits the needs of most pages.
 
-It is unclear at this time how pages that require forms and fields will be handled.
+It is unclear at this time how pages that require customisation, forms or fields will be handled.
