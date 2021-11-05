@@ -19,6 +19,10 @@ DC did an investigation on how to handle language with AEM and came up with thre
 Option 2 was agreed on with mentality of trying to fail fast. The main advantages are meta data is not repeated, one fragment is created for both official languages and handling language within an app is easier.
 Option 1 is the next best in the event option 2 becomes not viable. It is the standard for AEM pages and has been proven reliable.
 
+### Displaying AEM Content
+
+The DC React app fetches JSON provided by AEM once on page load. The JSON is loaded into the application's context to be reused and displayed on the page.
+
 ## AEM Content Models
 
 AEM Content Models are the templates that define content fragments. A single model approach is being taken to build one content model that is generic but flexible to fit the design and give content creators flexibility. A single model fits the needs of most pages.
