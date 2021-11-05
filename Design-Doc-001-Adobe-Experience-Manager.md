@@ -9,7 +9,7 @@ Digital Centre(DC) is taking advantage of AEM's headless CMS capabilities. Using
 
 ## Surfacing content
 
-### Language
+### Handling Language
 
 DC did an investigation on how to handle language with AEM and came up with three potential options.
 1. Language specific fragments separated by folder structures (/en containing English fragments and /fr containing French fragments)
