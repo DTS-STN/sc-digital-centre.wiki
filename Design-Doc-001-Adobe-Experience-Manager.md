@@ -6,3 +6,15 @@ Adobe Experience Manager (AEM), is a comprehensive content management solution f
 ## How is it being used in the Digital Centre(DC) product?
 
 Digital Centre(DC) is taking advantage of AEM's headless CMS capabilities. Using AEM's API(Application Programming Interface) the React front end of the DC application can surface content from AEM. This architecture allows AEM to surface the exact same content to multiple platforms (ie Web apps, Phone apps, Alexa, Chatbot, etc.)
+
+## Surfacing content
+
+### Language
+
+DC did an investigation on how to handle language with AEM and came up with three potential options.
+1. Language specific fragments separated by folder structures (/en containing English fragments and /fr containing French fragments)
+2. Bilingual models appending En or Fr to field names
+3. Metadata within fragments to describe language
+
+Option 2 was agreed on with mentality of trying to fail fast. The main advantages are meta data is not repeated, one fragment is created for both official languages and handling language within an app is easier.
+Option 1 is the next best in the event option 2 becomes not viable. It is the standard for AEM pages and has been proven reliable.
