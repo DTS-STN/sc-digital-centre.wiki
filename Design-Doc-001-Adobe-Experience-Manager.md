@@ -33,4 +33,4 @@ It is unclear at this time how pages that require customisation, forms or fields
 
 ### AEM Caching bug
 
-AEM caches content fragments and doesn't refresh for an unknown amount of time. This is a documented bug that is being worked on. The issue is returning cached data after a fragment is updated. A workaround is to add query string parameters at the end of a request that are updated when publishing fragments.
+AEM caches content fragments and doesn't refresh for an unknown amount of time causing stale content to be surfaced. This is a documented bug that is being worked on. A workaround is to add query string parameters at the end of a request that are updated when publishing fragments.
