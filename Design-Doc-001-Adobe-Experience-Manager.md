@@ -28,3 +28,9 @@ The DC React app fetches JSON provided by AEM once on page load. The JSON is loa
 AEM Content Models are the templates that define content fragments. A single model approach is being taken to build one content model that is generic but flexible to fit the design and give content creators flexibility. A single model fits the needs of most pages.
 
 It is unclear at this time how pages that require customisation, forms or fields will be handled.
+
+## Risks
+
+### AEM Caching bug
+
+AEM caches content fragments and doesn't refresh for an unknown amount of time. This is a documented bug that is being worked on. The issue is returning cached data after a fragment is updated. A workaround is to add query string parameters at the end of a request that are updated when publishing fragments.
