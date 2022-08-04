@@ -9,3 +9,8 @@ We are following customised truck-based branching strategy that separates _dev_ 
 
 We have a whole suite of tests, that are executed at various phases of development, based of the _Branching Strategy_.
 [View the _Testing Strategy_.](./Testing-Strategy)
+
+## Release Strategy
+
+We intend on having a number of environments to support a release cycle that mirrors our _Branching Strategy_, enables intensive testings, and ensures no surprises in Production.
+[View the _Release Strategy_.](./Release-Strategy)
