@@ -18,6 +18,7 @@ _Note: This has often been refereed to as a "Release" environment, but due to th
 
 The Staging Environment will be a static environment. 
 It will be auto updated with any changes to the _main_ branch.
+Tags should be added to the _main_ branch to represent a production ready release candidate.
 
 This environment will also be used to run some additional tests like Manual A11y Audits.
 
@@ -29,6 +30,7 @@ TBD - do we need something separate for Performance and Penetration testing or c
 
 This environment will only be updated when approval is granted.
 It should be deploying the same container that was previously created to deploy Staging.
+Tags should be added to the _main_ branch to represent a production deployment.
 It **must** always be manually triggered.
 SRE to provide input on Canary, Blue/Green, or another pattern (ideally with Staging).
 
