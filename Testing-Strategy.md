@@ -61,7 +61,7 @@ Snyc and Dependabot both look at all our dependency and notifying us, creating P
 We would have to decide if that fix needs to go directly to _main_ as a _hotfix_ or be merged to _dev_ to test integration prior.
 Dependabot will also inform us of dependencies that have newer versions available.
 
-### Accessability (A11y) tests
+### Manual Accessability (A11y) tests
 
 We have quite a few automated accessibility checks in place, however it's impossible to fully validate accessibility with automation.
 So we also will make use of the department provided accessibility audit.
