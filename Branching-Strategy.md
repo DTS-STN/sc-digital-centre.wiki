@@ -28,4 +28,5 @@ Once merged to _main_, _main_ should then be merged to _dev_. This is the only i
 
 ## Visual Representation
 
-![image](https://user-images.githubusercontent.com/22419216/182875231-b06db71a-aa05-41ae-a946-c69983da59d4.png)
+![image](https://user-images.githubusercontent.com/22419216/183718481-1d3ceecc-4d3a-41bd-84b4-0892ea78d6e1.png)  
+Update diagram in confluence https://confluence.dts-stn.com/display/DD/SCH+Branching+Strategy
