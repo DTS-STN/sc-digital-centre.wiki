@@ -18,5 +18,5 @@ npm i occasionally overwrites the modified node modules. Therefor "npm run dev" 
 ### Browser or Network settings
 ECAS requires the browser to make requests through the proxy as well. Devs can either configure their browser or all their operating system traffic to route through the proxy (Browser/Operating system specific).
 
- Browser: (Firefox manual proxy configuration)[https://support.mozilla.org/en-US/kb/connection-settings-firefox]
- Operating System: (Ubuntu manual proxy configuration)[https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-configure-proxy-on-ubuntu-18-04/]
+ Browser: [Firefox manual proxy configuration](https://support.mozilla.org/en-US/kb/connection-settings-firefox)
+ Operating System: [Ubuntu manual proxy configuration](https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-configure-proxy-on-ubuntu-18-04/)
