@@ -26,9 +26,10 @@ This environment will also be used to run some additional tests like Manual A11y
 
 https://sc-digital-centre-staging.bdm-dev.dts-stn.com/
 
-### *Test
+### Performance
 
-TBD - do we need something separate for Performance and Penetration testing or could Staging be used. SRE to provide input/advice.
+We will have a Performance environment that will use our production capacity settings (helm charts) but point to our staging integration points (env variables).
+The Performance environment is expected to only be available when tests are being done, approximately every 3-9 months as needed.
 
 ### Production
 
