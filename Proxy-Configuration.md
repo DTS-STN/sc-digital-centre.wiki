@@ -10,7 +10,9 @@ The proxy configuration is a temporary workaround to reach ECAS's test environme
 
 ### proxyconfig
 "npm run proxyconfig" copies over required files for the application to forward its traffic.
+
 An environment variable is required for proxyconfig http_proxy="http://localhost:3128".
+
 npm i occasionally overwrites the modified node modules. Therefor "npm run dev" also runs proxyconfig on startup.
 
 ### Browser or Network settings
