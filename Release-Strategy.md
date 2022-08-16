@@ -31,12 +31,12 @@ https://sc-digital-centre-staging.bdm-dev.dts-stn.com/
 We will have a Performance environment that will use our production capacity settings (helm charts) but point to our staging integration points (env variables).
 The Performance environment is expected to only be available when tests are being done, approximately every 3-9 months as needed.
 
-### Production
+### Production & Pre-Prod
 
 This environment will only be updated when approval is granted.
-It should be deploying the same container that was previously created to deploy Staging.
-Tags should be added to the _main_ branch to represent a production deployment.
 It **must** always be manually triggered.
-SRE to provide input on Canary, Blue/Green, or another pattern (ideally with Staging).
+As Next.JS requires a build to be made for environment variables to be injected we intend on having a Pre-Prod environment along side the Production environment to leverage as blue/green deployment strategy.
+The Pre-Prod environment should only be used just prior to production deployment for sanity tests of the built application and integration.
+The Pre-Prod environment should be using the exact same configurations as the Production environment.
 
 _It would be ideal to have the approval to deploy on a bi-weekly or monthly basis._
