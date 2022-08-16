@@ -38,5 +38,5 @@ If merged to _main_, _main_ should then be merged to _dev_. This is the only ins
 
 ## Visual Representation
 
-![image](https://user-images.githubusercontent.com/22419216/183718481-1d3ceecc-4d3a-41bd-84b4-0892ea78d6e1.png)  
+![image](https://confluence.dts-stn.com/rest/gliffy/1.0/embeddedDiagrams/0042e28e-7dab-434b-a723-de5e1fdaf7d6.png)  
 Update diagram in confluence https://confluence.dts-stn.com/display/DD/SCH+Branching+Strategy
