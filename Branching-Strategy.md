@@ -4,9 +4,17 @@ Our branching strategy consists of two constant (non-deleteable, protected) bran
 
 ## The branches
 
+### release*
+
+The Release* branch will track a release to production and any changes made to it along the way of that release existing.
+Release branches will be created from main branch, once all features for a release are ready and merged in main; bug fixes can still be made against this branch once created, before released to production.
+There will be multiple release branches as we have multiple releases.
+A new release branch is not needed for bug fixes or hotfix patches.
+The naming convention for these branches should be `release-#`; '#' will typically reference the major version being released, sometimes the minor, and sometimes a 'beta' or 'alpha' flag in addition to a number.
+
 ### main
 
-Main branch will hold code that is ready for production. The production environment would deploy code from a tag on the main branch to facilitate easier roll-backs, deploying code from any point in time. It will also deploy code to any pre-prod environment, such as "Staging". Key tests (A11y, Perf, Pen), should be performed against this branch.
+Main branch will hold code that is ready for production, but not yet in production.
 
 ### dev
 
@@ -20,11 +28,13 @@ These branches should follow a naming convention of `ADO#-description`. They are
 
 ### *Hot-Fix
 
-These branches should follow a naming convention of `HF-ADO#-description`. These are to make a fix to a production build that **must** be deployed as-soon-as-possible. These should only be merged to _main_. They should not contain any new features. They should be as minimal as possible to fix the issue and avoid breaking changes for dependencies as much as possible. 
+These branches should follow a naming convention of `HF-ADO#-description`.
+These are to make a fix to a production build that **must** be deployed as-soon-as-possible.
+These should only be merged to the _release*_ branch that needs the fix and into _main_ only if the fix is also needed there. They should not contain any new features. They should be as minimal as possible to fix the issue and avoid breaking changes for dependencies as much as possible. 
 
 Generally used as a method to patch for security.
 
-Once merged to _main_, _main_ should then be merged to _dev_. This is the only instance _main_ should merge to _dev_.
+If merged to _main_, _main_ should then be merged to _dev_. This is the only instance _main_ should merge to _dev_. _release*_ should never be merged into any other branch.
 
 ## Visual Representation
 
